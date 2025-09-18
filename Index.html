@@ -8,20 +8,28 @@
 </head>
 <body class="bg-gray-100">
 
-    <!-- Header / Navigation -->
-    <header class="bg-gray-300 shadow-md">
-        <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
-            <div class="flex items-center justify-center h-16 w-16 rounded-full bg-gray-200 overflow-hidden">
-  <img src="grace-logo-color.jpg" alt="Grace Logo" class="h-full w-full object-contain">
-</div>
+   <!-- Header / Navigation -->
+<header class="bg-gray-300 shadow-md">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+    <!-- Logo -->
+    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-gray-200 overflow-hidden">
+      <img src="grace-logo-color.jpg" alt="Grace Logo" class="h-full w-full object-contain">
+    </div>
 
-            <ul class="flex gap-4">
-                <li><a href="index.html" class="hover:bg-green-500 px-4 py-2 rounded font-bold text-white bg-gray-800">Home</a></li>
-                <li><a href="about.html" class="hover:bg-green-500 px-4 py-2 rounded font-bold text-white bg-gray-800">About</a></li>
-                <li><a href="contact.html" class="hover:bg-green-500 px-4 py-2 rounded font-bold text-white bg-gray-800">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <!-- Mobile Menu Button (Checkbox Hack) -->
+    <input type="checkbox" id="menu-toggle" class="peer hidden">
+    <label for="menu-toggle" class="md:hidden cursor-pointer text-2xl text-gray-800">
+      ☰
+    </label>
+
+    <!-- Menu -->
+    <ul class="hidden md:flex gap-4 peer-checked:flex peer-checked:flex-col peer-checked:absolute peer-checked:top-16 peer-checked:left-0 peer-checked:w-full peer-checked:bg-gray-200 peer-checked:p-4">
+      <li><a href="index.html" class="hover:bg-green-500 px-4 py-2 rounded font-bold text-white bg-gray-800 block">Home</a></li>
+      <li><a href="about.html" class="hover:bg-green-500 px-4 py-2 rounded font-bold text-white bg-gray-800 block">About</a></li>
+      <li><a href="contact.html" class="hover:bg-green-500 px-4 py-2 rounded font-bold text-white bg-gray-800 block">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
     <!-- Hero Section -->
     <section id="home" class="flex flex-col md:flex-row items-center justify-center max-w-6xl mx-auto my-16 gap-8 px-6">
